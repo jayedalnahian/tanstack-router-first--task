@@ -1,0 +1,39 @@
+.archive {
+  padding-top: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.archive-title{
+    width: 100%;
+    font-size: 32px;
+    padding-left: 24px;
+    border: 1px solid black;
+
+}
+
+.archive-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* make column widths predictable and use full container width */
+  box-sizing: border-box;
+}
+
+.archive-table-checkbox{
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+}
+
+
+.archive-table-text{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.archive-table th,
+.archive-table td {
+  padding: 12px 16px;
+  border: 1px solid #E5E7EB; /* move borders to cells for consistent layout */
+  vertical-align: middle;
+}
